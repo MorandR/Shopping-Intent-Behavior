@@ -1,0 +1,8 @@
+Eliminated_Features:
+1-Informational_Duration
+2-TrafficType
+3-Administrative_Duration
+5-Informational
+5-Browser
+6-Region
+7-Administrative
